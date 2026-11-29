@@ -1,8 +1,22 @@
 {
- "actualizado": "2026-11-29T11:35:03.763Z",
+ "actualizado": "2026-11-29T19:59:20.332Z",
  "zona_horaria": "America/Bogota",
- "total": 68,
+ "total": 70,
  "items": [
+  {
+   "titulo": "Hallaron muerto a joven desaparecido en una arrocera de Ibagué",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2hJZ0VtS3RmMldnY3FUc0N5RWhGeUxrMTNSaWp0MDVxWHJPZnE2M3NwZnNwS3ZhY2l6c2ZjMFFha1FRbEVTcUhPcXpMbXJsblJoVndkX0hMY0ZDbi1mSm5VYmRkU2VaUDVaa0tKdUlCSnBERzA1NVI5TTZZTmdISkJSOUszNnVXWWd6RVZseXU1Zk5nN0VEX2YtMA?oc=5",
+   "fuente": "HSB Noticias",
+   "fecha": "2026-11-29T17:35:26.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Arroceros del Tolima cuestionan propuesta de sustituir el arroz por cultivos como el marañón",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTDhyT1dfblpyQmU0ZmJaTFBkdFdtTUwyQXZQNDFTQlVVZTNOOWh6VVBGVGZwVmJnUHhsZVZJa1JPcUJ4YUVfTlJnbDdHRmluekt0RFc4blVVdXJ0RUFvckwyOHE3UUM3T0ZacHpndElRczhYYW9ra09ScFNOU1ZXcXdOUGxtTFc1RGxEUkdwLWZwRFlpaFdBSDNQMFctUWlVdEw3YzZNRGcyeV8wNzV2emRkckFldGpG0gG-AUFVX3lxTFBoYWJoZmpCMWhWSnVzYXVKYVlnR0FlQnU0b0JUWU5JMkhPekVPYm45c042RkI4Ykw3c2tWQUVjR1MyQzlGcW0xc0dkNXk2ZW1RUGg4Vm1MV21ZSTF5SVVCeERtbWZMWWx5S2xvTXFRQjc0dVdPTDljMkFFdDBYejU5T29Zd0djNnhhdDNocENyUjluM0t6VHNNMHZtM05jLWJuT0Fab1ZuOXk1a0NSOWJlYV9Eb3l6c2ZnbEpDUVE?oc=5",
+   "fuente": "Enfoque TeVe",
+   "fecha": "2026-11-28T15:00:21.000Z",
+   "imagen": ""
+  },
   {
    "titulo": "Gobierno nacional anuncia medidas para fortalecer al sector arrocero colombiano",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xOGdFdWhDc3JVOXc5N2U0Z0s3WUVpR0o1YWpEQ3NqbWhVX0lvUE9PajhUd0ViZUR6eUlPb2o5OW5sU3lSYkRtc2Q5c0h4STBCYU02amttVjMtMld6RGc?oc=5",
@@ -61,8 +75,8 @@
   },
   {
    "titulo": "Gobierno propone plan para elevar competitividad arrocera",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDFpMjN3WlZkLVd3Y2N6WW9YUWdSOWpQeXRDbkFyUndGTHBnTkhoQVN2STNCcXZEdlNZNzg2MVBPOEI5MmVfaDZkM0dpazhMQndUdmk2cEdJUTN1VGNGS3FaMXlMTWM1ejFVMVdfXzBkQTlaMm5qWUYzU19ST2VLM192d1dySERRYzQzbzdkTjZUM2NyUzlsZg?oc=5",
-   "fuente": "Diario del Sur",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTmhlaFBsanlocmJ4cTUtSVoxSTVlMGJTWjhFMzlnODkyd1hHVU9zMFUtMUYwYUFhUHBPSDlxTTJGRDZNNHlDY2tqNDJISXdVU0ltNjBoSEV3c0JRbk1kSWlLM0NIMWtTZ3FHT3JXZ01uMEhUa3VQbGFldlQzVjdpMExuRHF3SnFNdkYxdWVvd3hKd2RN?oc=5",
+   "fuente": "HSB Noticias",
    "fecha": "2026-11-26T21:37:38.000Z",
    "imagen": ""
   },
@@ -123,13 +137,6 @@
    "imagen": ""
   },
   {
-   "titulo": "Arroceros del Tolima cuestionan propuesta de sustituir el arroz por cultivos como el marañón",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTDhyT1dfblpyQmU0ZmJaTFBkdFdtTUwyQXZQNDFTQlVVZTNOOWh6VVBGVGZwVmJnUHhsZVZJa1JPcUJ4YUVfTlJnbDdHRmluekt0RFc4blVVdXJ0RUFvckwyOHE3UUM3T0ZacHpndElRczhYYW9ra09ScFNOU1ZXcXdOUGxtTFc1RGxEUkdwLWZwRFlpaFdBSDNQMFctUWlVdEw3YzZNRGcyeV8wNzV2emRkckFldGpG0gG-AUFVX3lxTFBoYWJoZmpCMWhWSnVzYXVKYVlnR0FlQnU0b0JUWU5JMkhPekVPYm45c042RkI4Ykw3c2tWQUVjR1MyQzlGcW0xc0dkNXk2ZW1RUGg4Vm1MV21ZSTF5SVVCeERtbWZMWWx5S2xvTXFRQjc0dVdPTDljMkFFdDBYejU5T29Zd0djNnhhdDNocENyUjluM0t6VHNNMHZtM05jLWJuT0Fab1ZuOXk1a0NSOWJlYV9Eb3l6c2ZnbEpDUVE?oc=5",
-   "fuente": "Enfoque TeVe",
-   "fecha": "2026-11-25T12:37:34.000Z",
-   "imagen": ""
-  },
-  {
    "titulo": "Arroz verde vietnamita: Elevando el valor de los granos de arroz.",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WNHo4UHM1RkZCOGxDMXlSaFp0REFFbU9xcThtR21TMGVFbGJYeFlDTDIwd1JGS2FPb01VUi1jdkhVYlp3UXhRc29wLWZ5bnEtU3h5WWkwaTkydkRkYndlV0poelYyYzNwaWFUMXlEQTFXd3BUaUVn?oc=5",
    "fuente": "Vietnam.vn",
@@ -176,6 +183,13 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWFnNzlUamdOaGMwM3VNVW1xczM0dHY1ZDBON2dyS3pJUzY5VTBpXy1PMkZyUXd6SnRSTkJBRHhSUW9xcVRZTzNfUXFMLVd5UGFJTlJPMHFaWVFRal9LZkRHUTd5dFhuMkVxcGdoZnRCcGhKeHdpWnd2d3VQZ3R4Z2V6RnRJSlN4ZDNidWxuUHVTY0lY?oc=5",
    "fuente": "Vietnam.vn",
    "fecha": "2026-11-24T11:44:29.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Los arroceros de la Albufera plantean inundar los campos pero no cultivar para no perder ayudas el año que viene",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTTNmWUZOOWRzVWJWM1I0ZHVWa3lFcC0xVFFSbG9GZVAzQlpIa0htTEI5cU12MXJFMXJ2RlRrMmFMYjRwODltbUUtN2M1YmpySGw3amkyTV9CNkg4aHNwYmdZYWo4N1lWdkFvX2NveGJvSzJ5RFVUVmdYek5lalFJOEVPR0gwTm5fSE5uMnZYWmlTTGZCcEJpSkR2NXZfdWhrTXMyZmxfcjNMMFhnQktSd2ctZW8xZjhRYXBKODJ0c2vSAcYBQVVfeXFMUHZuOWdwNE5NWjFQWTB0UkdTby1vd3lzdFV1bFlITFFNTGExVFJaU1VTUXlubGJuT2JmSWdWVG1LNW8xN2ZrNXBic2xYc2hLeUc1MDdMRGQ0VkpLN1BUOTlsbE5vazY0ZWlKcjAzNURKSjUwd0tzYVRMVngtRjY0aEstdnlXVlo0Q1VndVlKU3FaYjRJLWxwQW1yYTNlZFpSaDVfdkFaQTZIUThYYzVSQml6anhJYlp3QVQwU0dPUEthWmVURU1B?oc=5",
+   "fuente": "Las Provincias",
+   "fecha": "2026-11-23T23:44:28.000Z",
    "imagen": ""
   },
   {
@@ -228,9 +242,9 @@
    "imagen": ""
   },
   {
-   "titulo": "Todo listo para el 40.° Congreso Nacional Arrocero en Bogotá",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcUs0LXZBOHBjdU1FeUhjX0g5Ym9RYV9EMnBFRUNiUTlKYkdfOWhmb1IxRU1HdFZlLUpQV3NvWmhTZVcxN2ZJVXlHLU80Mk9Nd1h3Q3d2dWcybWlQM3liLVRMb2RiWEowTHFhN2k2S0IwTEpCb0ZTVm9Bd2NDWHdOOVEtMlVEZ0JESDhZV2pYWQ?oc=5",
-   "fuente": "areacucuta.com",
+   "titulo": "Todo listo para el 40° congreso nacional arrocero en Bogotá",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0I5VXc5SGE1VUtWNjgtc2FiR2xYRVlfdjRjdjJMQnkyYVdjMUZOVzdnRE0xQ0FqT1R3alNkekJGWllqcFh3cUhibGdWLTBUeE5fUXE5UkYxQUlPaktHTnJhYmJacGh2OXM3UFQ3Ri1TaHBIRkd6UW9YeXh0cXdRMk1XaDI2OTFmU1VKbEM5V3l1UDZibTlMeXNiTFMzaGhjaWVVMS1QNFo1Q25xY2Vz?oc=5",
+   "fuente": "PRENSA LIBRE CASANARE",
    "fecha": "2026-11-19T08:00:00.000Z",
    "imagen": ""
   },
