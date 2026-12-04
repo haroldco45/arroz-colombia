@@ -1,8 +1,15 @@
 {
- "actualizado": "2026-12-03T16:46:52.861Z",
+ "actualizado": "2026-12-04T09:07:30.576Z",
  "zona_horaria": "America/Bogota",
- "total": 86,
+ "total": 88,
  "items": [
+  {
+   "titulo": "Ministro de Agricultura anunció medidas para el sector arrocero durante el 40 Congreso Nacional del gremio",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU3lwTmNyS2wyaEczd25XWEczUjZfdjVUVEZDYmU3aW1NVHR3MGdlcWp6cmFEMzVpRWhTNndNODJIS1k0a0o1RV9XT0s5M0hnNEhfR29XSGtJeUUtbWdIamRUSWZsQU85SlhWbm1QODFsalRCZHVXSG5wUEtVczNST3c5MmJNdkFCNXZuWUc2RDVDa2FfSGJvODQtOUNsY0NJdC03YW5Nc1BJYWF1VllYY1VSYUgzeExLQ1d5azk0OVBabzRGbHNTeURQZ0VyMFZvZFRQdjIwSQ?oc=5",
+   "fuente": "Mi Canal 2",
+   "fecha": "2026-12-04T02:16:51.000Z",
+   "imagen": ""
+  },
   {
    "titulo": "El arroz europeo enfrenta una crisis de precios y reclama protección ante las importaciones",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdThBR0x2N29EdURjdlZXNWd0YVF4b3lLSTFWR3hJbFp1TXRXaDNfd2FvSURab3hObXlsanhDS3NBaUVSWEoxNklGTzlyZFFPNWJ5d2tjT2ZMeEdkNGJnQU16dVpmLWdyRkhZRXFQNnlNQ1dXV1RnRS02VEhDNTAwS2QybTQ0Vzl6RlVBSnhGVHV1TkE1cXBISUc4dlJfY2J5c2tEcHNMWnlqSzNWdzNzSEZMazVLMUg3aTVCZWk5QU11aTZtZk80UG15ODFKVlN3Y0E?oc=5",
@@ -71,6 +78,13 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1RSSUpqTXFIVnVJckZMX2hORFB2blo0S014VlpBazVyMVdUeTk1bkRrdHViYnp4SksxdDRKZVBVVHZoN2FUVWNzaUx0Z2ZNSXQtZUU0aU9vTzhEcUxRckNXZjlTamNwLXFObmVUS1RQRzRxWExVRUVuc2s4cFRiQlBEZUN4MGhuSjQwR0RUWW45THlkV3ptajk0WVNVSU90ZFVqSmV0Ty1mMDd6T3hyX0x0eWh2c3c0VHZjN1ExeE9LRTROdEQyQzhzLVMzUUlZQmfSAdMBQVVfeXFMUE1NZ1htMXNLeTJOTzJCSGpxRzNlTW5OQXZTd2R3cmpMMUh5dE5jcUpLZzlOV2lxYkZXMEhVMkVlZDNnWjkydGg1MTBoMUd5V19scU40cXVGejFEdm50NHlaUGtQOEFWLWdta3d2dVVBTnoyVXYwbG1PbklKNDhReDg0VW5VU3pZZzBDb3prTFRKODBhc0JzR2MtYXhFeUlHeGpWSFdYMDFobmRlckdhbjFWM3pDc1dLMlFEbWMzQTJzWDVIaUh3MmRBRGRmcUwxMDhFNA?oc=5",
    "fuente": "LaRepublica.co",
    "fecha": "2026-11-30T20:20:19.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Paro agrario en Perú: arroceros reclaman ayuda tras daños en 40.000 hectáreas",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzljY3Zrbk9uYzFfcUVxWW0tQ29MekdjNVhDdmhPYU9kMzdnaW8tQmEzdmN2Z3c2aDlWSWxweDh0cXdMOTd0b1J6b3NsTTN3LXhQMTNQeGEwRTRrY1N4dWs5TE0zdktfbTUtQi1mRV8zWHZoaDJ5VnNpcGNJQ3pkbkg0alJGVjYzMWFIb1p4QmlFUGdfaGVkNmtGRXpKZXZORnVfaVFwZkp0aWZQS29ORWJUWGpVcFRIei1LX3RqRGFKUQ?oc=5",
+   "fuente": "AgroLatam",
+   "fecha": "2026-11-30T20:11:00.000Z",
    "imagen": ""
   },
   {
@@ -207,13 +221,6 @@
    "imagen": ""
   },
   {
-   "titulo": "Productores de arroz piden ayuda: Fenómeno El Niño afectó 40 mil hectáreas en Tumbes y Piura",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRlNyX09STVFaVTNOdGFOdGtlSGZCbVUyNGJ1dkRFUzhscFpfbmdaTjgwRDJsU2ViU0FTRjI5UndZS0E0WmE4N1l2WXVLRGhHZEtRNTEwM09OVzNTLXhGSnotSUNPLWM2Q2NtLVhJX0VKdG5VdUg4eXhsai1zT3FqbmpGd0taNFJfS21vV0hDUENhWEw5YjdHem5Ob09XQTdSNHRMS29BaVFPNXVENWZ2bTg5VGM2cEc1YUFVMDd0ZmhXeDViMlFsM20zeEHSAecBQVVfeXFMTkpoandzMTE4dktWOHNKbWxWV29yMF9vUW1vaTBtRF92eHVhNHdnaEJNZVU3V0IyWkVnSFFjRDJuNE5lOFVVQm9YREpDS283UTZKbG5uS2dCM18zRUpzXzVGTjQ2ME1iSDhJVlQ3bmJlYWZnMlJTTzcxMk5EX0VDUnVEaGtDbU9mTVdhQlVQXy1Wa0lIbmlRWkRnMVVNaHZDLTJhV25KUHRwc3p0cVplWG1EZkU5WGtHYjRTcnh1dm93QkdMUnM3OUpvZGdqS3paclRycXBfWGZ5M2kyUFNqVE9FQVI1blBV?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-11-25T14:59:00.000Z",
-   "imagen": ""
-  },
-  {
    "titulo": "Consejo Agroproductivo fijó en 87% el avance de cosecha de arroz y garantiza más de tres meses de abastecimiento",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSjVlS29acDZNSGlfTTlvMjd0SkRxNFdCbVZYNk9kVmZzRTN3d3JzQnRQbDhOZEt0VDdjckx0aEhscUhjN21KZGtQMFhXZm5VOFkzZGk1Q3VQdnhuTkl4MEJLOVhlY0llX2RQTlpTLTFMdWlNWTZkRnJJYllheG5Id29rN1ZfSGxNV1NoY2dqYjdJMklYOExMc05UWEFkMURjcm04SHpXSjNBRUdfTE5mTHdVMGVuc3J2WVV0OW5LSG8xOVR5M1JKTEt6TU81QWpBSWY4Mm0yTQ?oc=5",
    "fuente": "EL UNIVERSAL",
@@ -239,6 +246,13 @@
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOT0xhRTl5M05hRFRha2RxVXdVZ3VQeDRMbllodmN4c1EwVGNYWlVVUTU1eHVucnE5SDFxbHdxck5WOS03bDdES2RkZ2h5ZFhocTQtMk5iaG9KM1dHcnJLVWV6M2Z0TUx2amxCdVFGdFVlZG93TFZTanVtQlhjUFJIeGxmcmpMWWV3QXpETEJUek9XaG9qeVRCR0lvc2dQYU53cG8wR3oxbVo0dEdZTWE3QWExMnM0MGtiWS1YZkJmMHkwWW0xMm54OFlNaUg0MVJXTzlERkRBVE9EY2Q4TXVFUTU1RXM1WXZkTEtLNWZnazBLZlFqZWwtR2NB?oc=5",
    "fuente": "Facebook",
    "fecha": "2026-11-25T12:46:28.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Productores de arroz piden ayuda: Fenómeno El Niño afectó 40 mil hectáreas en Tumbes y Piura",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRlNyX09STVFaVTNOdGFOdGtlSGZCbVUyNGJ1dkRFUzhscFpfbmdaTjgwRDJsU2ViU0FTRjI5UndZS0E0WmE4N1l2WXVLRGhHZEtRNTEwM09OVzNTLXhGSnotSUNPLWM2Q2NtLVhJX0VKdG5VdUg4eXhsai1zT3FqbmpGd0taNFJfS21vV0hDUENhWEw5YjdHem5Ob09XQTdSNHRMS29BaVFPNXVENWZ2bTg5VGM2cEc1YUFVMDd0ZmhXeDViMlFsM20zeEHSAecBQVVfeXFMTkpoandzMTE4dktWOHNKbWxWV29yMF9vUW1vaTBtRF92eHVhNHdnaEJNZVU3V0IyWkVnSFFjRDJuNE5lOFVVQm9YREpDS283UTZKbG5uS2dCM18zRUpzXzVGTjQ2ME1iSDhJVlQ3bmJlYWZnMlJTTzcxMk5EX0VDUnVEaGtDbU9mTVdhQlVQXy1Wa0lIbmlRWkRnMVVNaHZDLTJhV25KUHRwc3p0cVplWG1EZkU5WGtHYjRTcnh1dm93QkdMUnM3OUpvZGdqS3paclRycXBfWGZ5M2kyUFNqVE9FQVI1blBV?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-11-25T08:00:00.000Z",
    "imagen": ""
   },
   {
