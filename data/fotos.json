@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T05:55:37.515Z",
+ "actualizado": "2026-12-27T09:52:09.109Z",
  "secciones": {
   "hero": [
    {
@@ -83,109 +83,8 @@
     "lic": "CC BY-SA 4.0"
    }
   ],
-  "cultivo": [
-   {
-    "titulo": "File:Tranplant-rice-tahiland.JPG",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Tranplant-rice-tahiland.JPG/960px-Tranplant-rice-tahiland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Tranplant-rice-tahiland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Tranplant-rice-tahiland.JPG",
-    "w": 1152,
-    "h": 864,
-    "autor": "No machine-readable author provided. Chiba007~commonswiki as",
-    "lic": "CC BY-SA 3.0"
-   },
-   {
-    "titulo": "File:India - Sights & Culture - Planting Rice Paddy 3 (5208915352).jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_3_%285208915352%29.jpg/960px-India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_3_%285208915352%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/6/67/India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_3_%285208915352%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_3_(5208915352).jpg",
-    "w": 3264,
-    "h": 2448,
-    "autor": "McKay Savage from London, UK",
-    "lic": "CC BY 2.0"
-   },
-   {
-    "titulo": "File:India - Sights & Culture - Planting Rice Paddy 1 (5208293805).jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_1_%285208293805%29.jpg/960px-India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_1_%285208293805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/0/0e/India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_1_%285208293805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_1_(5208293805).jpg",
-    "w": 3264,
-    "h": 2448,
-    "autor": "McKay Savage from London, UK",
-    "lic": "CC BY 2.0"
-   },
-   {
-    "titulo": "File:India - Sights & Culture - Planting Rice Paddy 5 (3245008474).jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_5_%283245008474%29.jpg/960px-India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_5_%283245008474%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/2/2b/India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_5_%283245008474%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_5_(3245008474).jpg",
-    "w": 3264,
-    "h": 2448,
-    "autor": "McKay Savage from London, UK",
-    "lic": "CC BY 2.0"
-   },
-   {
-    "titulo": "File:India - Sights & Culture - Planting Rice Paddy 6 (3245011208).jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_6_%283245011208%29.jpg/960px-India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_6_%283245011208%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/5/5d/India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_6_%283245011208%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:India_-_Sights_%26_Culture_-_Planting_Rice_Paddy_6_(3245011208).jpg",
-    "w": 3264,
-    "h": 2448,
-    "autor": "McKay Savage from London, UK",
-    "lic": "CC BY 2.0"
-   },
-   {
-    "titulo": "File:2014 Rice planting Mae Chan district 1.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2014_Rice_planting_Mae_Chan_district_1.jpg/960px-2014_Rice_planting_Mae_Chan_district_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/6/62/2014_Rice_planting_Mae_Chan_district_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:2014_Rice_planting_Mae_Chan_district_1.jpg",
-    "w": 2550,
-    "h": 1913,
-    "autor": "Takeaway",
-    "lic": "CC BY-SA 3.0"
-   },
-   {
-    "titulo": "File:Cambodian farmers planting rice.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Cambodian_farmers_planting_rice.jpg/960px-Cambodian_farmers_planting_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Cambodian_farmers_planting_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Cambodian_farmers_planting_rice.jpg",
-    "w": 3008,
-    "h": 2000,
-    "autor": "Brad Collis",
-    "lic": "CC BY 2.0"
-   },
-   {
-    "titulo": "File:2014 Rice planting Mae Chan district 3.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/2014_Rice_planting_Mae_Chan_district_3.jpg/960px-2014_Rice_planting_Mae_Chan_district_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/a/a0/2014_Rice_planting_Mae_Chan_district_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:2014_Rice_planting_Mae_Chan_district_3.jpg",
-    "w": 2550,
-    "h": 1130,
-    "autor": "Takeaway",
-    "lic": "CC BY-SA 4.0"
-   }
-  ],
+  "cultivo": [],
   "insumos": [
-   {
-    "titulo": "File:Paddy fields at Kadavoor.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Paddy_fields_at_Kadavoor.jpg/960px-Paddy_fields_at_Kadavoor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Paddy_fields_at_Kadavoor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Paddy_fields_at_Kadavoor.jpg",
-    "w": 3648,
-    "h": 2736,
-    "autor": "Jeevan Jose, Kerala, India",
-    "lic": "CC BY-SA 4.0"
-   },
-   {
-    "titulo": "File:Oryza sativa MHNT.BOT.2015.2.52.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Oryza_sativa_MHNT.BOT.2015.2.52.jpg/960px-Oryza_sativa_MHNT.BOT.2015.2.52.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/6/60/Oryza_sativa_MHNT.BOT.2015.2.52.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Oryza_sativa_MHNT.BOT.2015.2.52.jpg",
-    "w": 4510,
-    "h": 3298,
-    "autor": "Roger Culos",
-    "lic": "CC BY-SA 3.0"
-   },
    {
     "titulo": "File:Korea-Gyeongju-Sunset. on rice.jpg",
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Korea-Gyeongju-Sunset._on_rice.jpg/960px-Korea-Gyeongju-Sunset._on_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -205,6 +104,16 @@
     "h": 969,
     "autor": "http://stujophoto.com/ Lake Tahoe Event Photography",
     "lic": "CC BY-SA 3.0"
+   },
+   {
+    "titulo": "File:Paddy fields at Kadavoor.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Paddy_fields_at_Kadavoor.jpg/960px-Paddy_fields_at_Kadavoor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Paddy_fields_at_Kadavoor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Paddy_fields_at_Kadavoor.jpg",
+    "w": 3648,
+    "h": 2736,
+    "autor": "Jeevan Jose, Kerala, India",
+    "lic": "CC BY-SA 4.0"
    },
    {
     "titulo": "File:Graining paddy crops.jpg",
@@ -245,87 +154,97 @@
     "h": 1367,
     "autor": "Esmail Golshan Mojdehi",
     "lic": "CC BY-SA 3.0"
+   },
+   {
+    "titulo": "File:Rice In Thailand In The Evening (133631447).jpeg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rice_In_Thailand_In_The_Evening_%28133631447%29.jpeg/960px-Rice_In_Thailand_In_The_Evening_%28133631447%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/6/60/Rice_In_Thailand_In_The_Evening_%28133631447%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_In_Thailand_In_The_Evening_(133631447).jpeg",
+    "w": 2048,
+    "h": 1365,
+    "autor": "Chatchai Jomta",
+    "lic": "CC BY 3.0"
    }
   ],
   "zonas": [
    {
-    "titulo": "File:Cultivo de arroz.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Cultivo_de_arroz.jpg/960px-Cultivo_de_arroz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Cultivo_de_arroz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Cultivo_de_arroz.jpg",
-    "w": 1280,
-    "h": 960,
-    "autor": "Chilangoco",
+    "titulo": "File:Rice harvest car in Thailand.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Rice_harvest_car_in_Thailand.jpg/960px-Rice_harvest_car_in_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Rice_harvest_car_in_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_harvest_car_in_Thailand.jpg",
+    "w": 1024,
+    "h": 768,
+    "autor": "Love Krittaya",
+    "lic": "Public domain"
+   },
+   {
+    "titulo": "File:Rice harvest in Bali.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Rice_harvest_in_Bali.jpg/960px-Rice_harvest_in_Bali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/9/94/Rice_harvest_in_Bali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_harvest_in_Bali.jpg",
+    "w": 2592,
+    "h": 1944,
+    "autor": "Shura from Amsterdam, Netherlands",
+    "lic": "CC BY 2.0"
+   },
+   {
+    "titulo": "File:Farmer harvesting rice, Kampung Rawa 2014-06-20.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Farmer_harvesting_rice%2C_Kampung_Rawa_2014-06-20.jpg/960px-Farmer_harvesting_rice%2C_Kampung_Rawa_2014-06-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/8/89/Farmer_harvesting_rice%2C_Kampung_Rawa_2014-06-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Farmer_harvesting_rice,_Kampung_Rawa_2014-06-20.jpg",
+    "w": 3197,
+    "h": 2027,
+    "autor": "Crisco 1492",
     "lic": "CC BY-SA 3.0"
    },
    {
-    "titulo": "File:Cultivo de arroz (164326235).jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Cultivo_de_arroz_%28164326235%29.jpg/960px-Cultivo_de_arroz_%28164326235%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Cultivo_de_arroz_%28164326235%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Cultivo_de_arroz_(164326235).jpg",
-    "w": 1280,
-    "h": 960,
-    "autor": "Edgar Jiménez from Porto, Portugal",
-    "lic": "CC BY-SA 2.0"
-   },
-   {
-    "titulo": "File:Cultivo de arroz en Distracción.JPG",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Cultivo_de_arroz_en_Distracci%C3%B3n.JPG/960px-Cultivo_de_arroz_en_Distracci%C3%B3n.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Cultivo_de_arroz_en_Distracci%C3%B3n.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Cultivo_de_arroz_en_Distracci%C3%B3n.JPG",
-    "w": 4608,
-    "h": 3072,
-    "autor": "Alejandrorestrepouribe",
+    "titulo": "File:Rice harvest in Xizhou.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Rice_harvest_in_Xizhou.JPG/960px-Rice_harvest_in_Xizhou.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/d/da/Rice_harvest_in_Xizhou.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_harvest_in_Xizhou.JPG",
+    "w": 4928,
+    "h": 3264,
+    "autor": "Chris DeLacy",
     "lic": "CC BY-SA 4.0"
    },
    {
-    "titulo": "File:COSECHA DE ARROZ - panoramio.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/COSECHA_DE_ARROZ_-_panoramio.jpg/960px-COSECHA_DE_ARROZ_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/1/18/COSECHA_DE_ARROZ_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:COSECHA_DE_ARROZ_-_panoramio.jpg",
-    "w": 3472,
-    "h": 2604,
-    "autor": "JUAN DIEGO CHABUR",
-    "lic": "CC BY 3.0"
-   },
-   {
-    "titulo": "File:Campo de arroz 134.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Campo_de_arroz_134.jpg/960px-Campo_de_arroz_134.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Campo_de_arroz_134.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Campo_de_arroz_134.jpg",
-    "w": 4608,
-    "h": 3456,
-    "autor": "J.J.P. Santiago",
+    "titulo": "File:Golden Light Before Harvest, Kinari rice field, West Sumatra.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Golden_Light_Before_Harvest%2C_Kinari_rice_field%2C_West_Sumatra.jpg/960px-Golden_Light_Before_Harvest%2C_Kinari_rice_field%2C_West_Sumatra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/1/16/Golden_Light_Before_Harvest%2C_Kinari_rice_field%2C_West_Sumatra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden_Light_Before_Harvest,_Kinari_rice_field,_West_Sumatra.jpg",
+    "w": 5360,
+    "h": 3560,
+    "autor": "Dionbagindo",
     "lic": "CC BY-SA 4.0"
    },
    {
-    "titulo": "File:Cultivo de arroz en Distracción .jpg",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Cultivo_de_arroz_en_Distracci%C3%B3n_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Cultivo_de_arroz_en_Distracci%C3%B3n_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Cultivo_de_arroz_en_Distracci%C3%B3n_.jpg",
-    "w": 960,
-    "h": 640,
-    "autor": "Alejandrorestrepouribe",
-    "lic": "CC BY-SA 4.0"
+    "titulo": "File:Rice Harvest of Japan (1911 by Elstner Hilton).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Rice_Harvest_of_Japan_%281911_by_Elstner_Hilton%29.jpg/960px-Rice_Harvest_of_Japan_%281911_by_Elstner_Hilton%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Rice_Harvest_of_Japan_%281911_by_Elstner_Hilton%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_Harvest_of_Japan_(1911_by_Elstner_Hilton).jpg",
+    "w": 1215,
+    "h": 871,
+    "autor": "A.Davey from Portland, Oregon, EE UU",
+    "lic": "CC BY 2.0"
    },
    {
-    "titulo": "File:Measuring greenhouse gas emissions from rice production (9186).jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Measuring_greenhouse_gas_emissions_from_rice_production_%289186%29.jpg/960px-Measuring_greenhouse_gas_emissions_from_rice_production_%289186%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Measuring_greenhouse_gas_emissions_from_rice_production_%289186%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Measuring_greenhouse_gas_emissions_from_rice_production_(9186).jpg",
-    "w": 4288,
-    "h": 2848,
-    "autor": "Neil Palmer (CIAT)",
-    "lic": "CC BY-SA 2.0"
+    "titulo": "File:Rice Harvest in Japan 2 (1914 by Elstner Hilton).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Rice_Harvest_in_Japan_2_%281914_by_Elstner_Hilton%29.jpg/960px-Rice_Harvest_in_Japan_2_%281914_by_Elstner_Hilton%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/4/41/Rice_Harvest_in_Japan_2_%281914_by_Elstner_Hilton%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_Harvest_in_Japan_2_(1914_by_Elstner_Hilton).jpg",
+    "w": 1215,
+    "h": 871,
+    "autor": "A.Davey from Portland, Oregon, EE UU",
+    "lic": "CC BY 2.0"
    },
    {
-    "titulo": "File:Llanos Orientales - Arroz.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Llanos_Orientales_-_Arroz.jpg/960px-Llanos_Orientales_-_Arroz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/b/be/Llanos_Orientales_-_Arroz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Llanos_Orientales_-_Arroz.jpg",
-    "w": 1280,
-    "h": 960,
-    "autor": "Anvar2420",
+    "titulo": "File:Rice Field in Merced, Banate, Iloilo.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rice_Field_in_Merced%2C_Banate%2C_Iloilo.jpg/960px-Rice_Field_in_Merced%2C_Banate%2C_Iloilo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Rice_Field_in_Merced%2C_Banate%2C_Iloilo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_Field_in_Merced,_Banate,_Iloilo.jpg",
+    "w": 2592,
+    "h": 1944,
+    "autor": "Dandy1022",
     "lic": "CC BY-SA 4.0"
    }
   ],
@@ -413,489 +332,98 @@
   ],
   "mundo": [
    {
-    "titulo": "File:Rice Paddies - Bac Son Valley, Northeast Vietnam - 10 Dec. 2013.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Rice_Paddies_-_Bac_Son_Valley%2C_Northeast_Vietnam_-_10_Dec._2013.jpg/960px-Rice_Paddies_-_Bac_Son_Valley%2C_Northeast_Vietnam_-_10_Dec._2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Rice_Paddies_-_Bac_Son_Valley%2C_Northeast_Vietnam_-_10_Dec._2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Rice_Paddies_-_Bac_Son_Valley,_Northeast_Vietnam_-_10_Dec._2013.jpg",
-    "w": 1920,
-    "h": 616,
-    "autor": "Hoang Giang Hai from Hanoi, Vietnam",
-    "lic": "CC BY 2.0"
+    "titulo": "File:RFE06 rice 5.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/RFE06_rice_5.jpg/960px-RFE06_rice_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/a/a6/RFE06_rice_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:RFE06_rice_5.jpg",
+    "w": 1632,
+    "h": 1224,
+    "autor": "Love Krittaya",
+    "lic": "Public domain"
    },
    {
-    "titulo": "File:Oryza sativa(Asian Rice).jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Oryza_sativa%28Asian_Rice%29.jpg/960px-Oryza_sativa%28Asian_Rice%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Oryza_sativa%28Asian_Rice%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Oryza_sativa(Asian_Rice).jpg",
-    "w": 4032,
-    "h": 2268,
-    "autor": "Trevor Glenn",
+    "titulo": "File:Rice plantation in Thailand.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Rice_plantation_in_Thailand.jpg/960px-Rice_plantation_in_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Rice_plantation_in_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_plantation_in_Thailand.jpg",
+    "w": 1200,
+    "h": 800,
+    "autor": "Martin-Manuel Beaulne",
     "lic": "CC BY-SA 4.0"
    },
    {
-    "titulo": "File:Kanchanaburi, Thailand, Asian rice (Oryza sativa) grass.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Kanchanaburi%2C_Thailand%2C_Asian_rice_%28Oryza_sativa%29_grass.jpg/960px-Kanchanaburi%2C_Thailand%2C_Asian_rice_%28Oryza_sativa%29_grass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kanchanaburi%2C_Thailand%2C_Asian_rice_%28Oryza_sativa%29_grass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Kanchanaburi,_Thailand,_Asian_rice_(Oryza_sativa)_grass.jpg",
-    "w": 4032,
-    "h": 2688,
-    "autor": "Vyacheslav Argenberg",
-    "lic": "CC BY 4.0"
+    "titulo": "File:Oxen in rice farm Thailand.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Oxen_in_rice_farm_Thailand.jpg/960px-Oxen_in_rice_farm_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Oxen_in_rice_farm_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
+    "w": 1024,
+    "h": 768,
+    "autor": "Love Krittaya",
+    "lic": "Public domain"
    },
    {
-    "titulo": "File:Rice paddies Or. 27.407 - photo 002.tif",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Rice_paddies_Or._27.407_-_photo_002.tif/lossy-page1-960px-Rice_paddies_Or._27.407_-_photo_002.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/9/94/Rice_paddies_Or._27.407_-_photo_002.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Rice_paddies_Or._27.407_-_photo_002.tif",
-    "w": 7062,
-    "h": 5081,
-    "autor": "Nieuwenhuis, C.B. (1863-1922)",
-    "lic": "CC BY 4.0"
-   },
-   {
-    "titulo": "File:Oryza sativa L.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Oryza_sativa_L.jpg/960px-Oryza_sativa_L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Oryza_sativa_L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Oryza_sativa_L.jpg",
-    "w": 4160,
-    "h": 3120,
-    "autor": "Syariful Msth",
-    "lic": "CC BY-SA 4.0"
-   },
-   {
-    "titulo": "File:East Asian Rice Paddy - geograph.org.uk - 2590352.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/East_Asian_Rice_Paddy_-_geograph.org.uk_-_2590352.jpg/960px-East_Asian_Rice_Paddy_-_geograph.org.uk_-_2590352.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/4/43/East_Asian_Rice_Paddy_-_geograph.org.uk_-_2590352.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:East_Asian_Rice_Paddy_-_geograph.org.uk_-_2590352.jpg",
-    "w": 2560,
-    "h": 1920,
-    "autor": "Colin Smith",
+    "titulo": "File:Rice fields Chiang Mai.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Rice_fields_Chiang_Mai.jpg/960px-Rice_fields_Chiang_Mai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/8/87/Rice_fields_Chiang_Mai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_fields_Chiang_Mai.jpg",
+    "w": 1024,
+    "h": 732,
+    "autor": "echiner1",
     "lic": "CC BY-SA 2.0"
    },
    {
-    "titulo": "File:Asia Rice paddy.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Asia_Rice_paddy.jpg/960px-Asia_Rice_paddy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/6/66/Asia_Rice_paddy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Asia_Rice_paddy.jpg",
-    "w": 4928,
-    "h": 3264,
-    "autor": "SIRAG ALGAER",
+    "titulo": "File:Rice field..JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Rice_field..JPG/960px-Rice_field..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Rice_field..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_field..JPG",
+    "w": 1478,
+    "h": 1109,
+    "autor": "Milei.vencel",
+    "lic": "CC BY-SA 3.0"
+   },
+   {
+    "titulo": "File:View of rice farms in Pai, Thailand..JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/View_of_rice_farms_in_Pai%2C_Thailand..JPG/960px-View_of_rice_farms_in_Pai%2C_Thailand..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/5/5c/View_of_rice_farms_in_Pai%2C_Thailand..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_rice_farms_in_Pai,_Thailand..JPG",
+    "w": 3648,
+    "h": 2736,
+    "autor": "Flora-Victoria",
     "lic": "CC0"
    },
    {
-    "titulo": "File:Laterite road rice paddy Southeast Asia monsoon.jpg",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Laterite_road_rice_paddy_Southeast_Asia_monsoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Laterite_road_rice_paddy_Southeast_Asia_monsoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Laterite_road_rice_paddy_Southeast_Asia_monsoon.jpg",
-    "w": 873,
-    "h": 613,
-    "autor": "Cmoffroad",
-    "lic": "CC0"
+    "titulo": "File:Rice fields dry season Karen.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Rice_fields_dry_season_Karen.JPG/960px-Rice_fields_dry_season_Karen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/6/68/Rice_fields_dry_season_Karen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_fields_dry_season_Karen.JPG",
+    "w": 3872,
+    "h": 2592,
+    "autor": "Adbar",
+    "lic": "CC BY-SA 3.0"
+   },
+   {
+    "titulo": "File:Karen rice fields controlled burn.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Karen_rice_fields_controlled_burn.JPG/960px-Karen_rice_fields_controlled_burn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Karen_rice_fields_controlled_burn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Karen_rice_fields_controlled_burn.JPG",
+    "w": 3872,
+    "h": 2592,
+    "autor": "Adbar",
+    "lic": "CC BY-SA 3.0"
    }
   ],
   "innov": [
    {
-    "titulo": "File:Rice-planting-machine,katori-city,japan.JPG",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Rice-planting-machine%2Ckatori-city%2Cjapan.JPG/960px-Rice-planting-machine%2Ckatori-city%2Cjapan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/2/22/Rice-planting-machine%2Ckatori-city%2Cjapan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Rice-planting-machine,katori-city,japan.JPG",
-    "w": 1600,
-    "h": 1200,
-    "autor": "katorisi",
-    "lic": "CC BY 2.5"
-   },
-   {
-    "titulo": "File:Rice-planting-machine 2,katori-city,japan.JPG",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Rice-planting-machine_2%2Ckatori-city%2Cjapan.JPG/960px-Rice-planting-machine_2%2Ckatori-city%2Cjapan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Rice-planting-machine_2%2Ckatori-city%2Cjapan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Rice-planting-machine_2,katori-city,japan.JPG",
-    "w": 1600,
-    "h": 1200,
-    "autor": "katorisi",
-    "lic": "CC BY-SA 3.0"
-   },
-   {
-    "titulo": "File:Seedbed of the rice,Katori-city,Japan.JPG",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Seedbed_of_the_rice%2CKatori-city%2CJapan.JPG/960px-Seedbed_of_the_rice%2CKatori-city%2CJapan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/2/24/Seedbed_of_the_rice%2CKatori-city%2CJapan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Seedbed_of_the_rice,Katori-city,Japan.JPG",
-    "w": 3872,
-    "h": 2592,
-    "autor": "katorisi",
-    "lic": "CC BY-SA 3.0"
-   },
-   {
-    "titulo": "File:Rice Transplanter in India.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Rice_Transplanter_in_India.jpg/960px-Rice_Transplanter_in_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Rice_Transplanter_in_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Rice_Transplanter_in_India.jpg",
-    "w": 4000,
-    "h": 3000,
-    "autor": "Nikhil.irri",
-    "lic": "CC BY-SA 3.0"
-   },
-   {
-    "titulo": "File:Redlands Rice-Transplanter-RP824.png",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Redlands_Rice-Transplanter-RP824.png/960px-Redlands_Rice-Transplanter-RP824.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Redlands_Rice-Transplanter-RP824.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Redlands_Rice-Transplanter-RP824.png",
-    "w": 1200,
-    "h": 800,
-    "autor": "Ash901",
-    "lic": "CC BY-SA 4.0"
-   },
-   {
-    "titulo": "File:Manual Rice transplanter.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Manual_Rice_transplanter.jpg/960px-Manual_Rice_transplanter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Manual_Rice_transplanter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Manual_Rice_transplanter.jpg",
-    "w": 4160,
-    "h": 2340,
-    "autor": "Ankitha olavilam",
-    "lic": "CC BY-SA 4.0"
-   },
-   {
-    "titulo": "File:Rice transplantation.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Rice_transplantation.jpg/960px-Rice_transplantation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Rice_transplantation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Rice_transplantation.jpg",
-    "w": 3024,
-    "h": 2016,
-    "autor": "youngki son",
-    "lic": "CC0"
-   },
-   {
-    "titulo": "File:Transplanting rice seedlings by machine in rural Japan in March 1994.jpg",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Transplanting_rice_seedlings_by_machine_in_rural_Japan_in_March_1994.jpg/960px-Transplanting_rice_seedlings_by_machine_in_rural_Japan_in_March_1994.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "full": "https://upload.wikimedia.org/wikipedia/commons/5/56/Transplanting_rice_seedlings_by_machine_in_rural_Japan_in_March_1994.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Transplanting_rice_seedlings_by_machine_in_rural_Japan_in_March_1994.jpg",
-    "w": 5070,
-    "h": 3283,
-    "autor": "Gpwitteveen",
-    "lic": "CC BY-SA 4.0"
+    "titulo": "File:2023 Arkansas Rice Field Day - 53092863832.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2023_Arkansas_Rice_Field_Day_-_53092863832.jpg/960px-2023_Arkansas_Rice_Field_Day_-_53092863832.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "full": "https://upload.wikimedia.org/wikipedia/commons/9/97/2023_Arkansas_Rice_Field_Day_-_53092863832.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:2023_Arkansas_Rice_Field_Day_-_53092863832.jpg",
+    "w": 4176,
+    "h": 2784,
+    "autor": "Ark. Agricultural Experiment Station",
+    "lic": "CC BY-SA 2.0"
    }
   ]
  },
- "videos": [
-  {
-   "titulo": "File:Bula Rice harvest WTR.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Bula_Rice_harvest_WTR.webm/960px-Bula_Rice_harvest_WTR.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bula_Rice_harvest_WTR.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Bula_Rice_harvest_WTR.webm",
-   "w": 1280,
-   "h": 720,
-   "autor": "Yawrei",
-   "lic": "CC BY-SA 4.0"
-  },
-  {
-   "titulo": "File:Rice field Japan autumn.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Rice_field_Japan_autumn.webm/960px-Rice_field_Japan_autumn.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/8/86/Rice_field_Japan_autumn.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Rice_field_Japan_autumn.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "Shironsilentpond",
-   "lic": "CC BY 4.0"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0033-Rice Harvest.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/20200724-NRCS-LSC-0033-Rice_Harvest.webm/960px-20200724-NRCS-LSC-0033-Rice_Harvest.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/b/be/20200724-NRCS-LSC-0033-Rice_Harvest.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0033-Rice_Harvest.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0706-Rice Harvest.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/20200724-NRCS-LSC-0706-Rice_Harvest.webm/960px-20200724-NRCS-LSC-0706-Rice_Harvest.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/0/07/20200724-NRCS-LSC-0706-Rice_Harvest.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0706-Rice_Harvest.webm",
-   "w": 1920,
-   "h": 1078,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0035-Rice Harvest.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/20200724-NRCS-LSC-0035-Rice_Harvest.webm/960px-20200724-NRCS-LSC-0035-Rice_Harvest.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/5/5a/20200724-NRCS-LSC-0035-Rice_Harvest.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0035-Rice_Harvest.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0027-Rice Harvest.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/20200724-NRCS-LSC-0027-Rice_Harvest.webm/960px-20200724-NRCS-LSC-0027-Rice_Harvest.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/6/64/20200724-NRCS-LSC-0027-Rice_Harvest.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0027-Rice_Harvest.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0028-Rice Harvest.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/20200724-NRCS-LSC-0028-Rice_Harvest.webm/960px-20200724-NRCS-LSC-0028-Rice_Harvest.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/d/d9/20200724-NRCS-LSC-0028-Rice_Harvest.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0028-Rice_Harvest.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0030-Rice Harvesting.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/20200724-NRCS-LSC-0030-Rice_Harvesting.webm/960px-20200724-NRCS-LSC-0030-Rice_Harvesting.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/4/46/20200724-NRCS-LSC-0030-Rice_Harvesting.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0030-Rice_Harvesting.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0029-Rice Harvest.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/20200724-NRCS-LSC-0029-Rice_Harvest.webm/960px-20200724-NRCS-LSC-0029-Rice_Harvest.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/5/58/20200724-NRCS-LSC-0029-Rice_Harvest.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0029-Rice_Harvest.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0029-Rice Harvesting.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/20200724-NRCS-LSC-0029-Rice_Harvesting.webm/960px-20200724-NRCS-LSC-0029-Rice_Harvesting.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/5/56/20200724-NRCS-LSC-0029-Rice_Harvesting.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0029-Rice_Harvesting.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0037-Rice Harvesting.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/20200724-NRCS-LSC-0037-Rice_Harvesting.webm/960px-20200724-NRCS-LSC-0037-Rice_Harvesting.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/8/81/20200724-NRCS-LSC-0037-Rice_Harvesting.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0037-Rice_Harvesting.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0025-Rice Harvesting.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/20200724-NRCS-LSC-0025-Rice_Harvesting.webm/960px-20200724-NRCS-LSC-0025-Rice_Harvesting.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/0/08/20200724-NRCS-LSC-0025-Rice_Harvesting.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0025-Rice_Harvesting.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0039-Rice Harvesting.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/20200724-NRCS-LSC-0039-Rice_Harvesting.webm/960px-20200724-NRCS-LSC-0039-Rice_Harvesting.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/c/c4/20200724-NRCS-LSC-0039-Rice_Harvesting.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0039-Rice_Harvesting.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0040-Rice Harvesting.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/20200724-NRCS-LSC-0040-Rice_Harvesting.webm/960px-20200724-NRCS-LSC-0040-Rice_Harvesting.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/6/6c/20200724-NRCS-LSC-0040-Rice_Harvesting.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0040-Rice_Harvesting.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0038-Rice Harvesting.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/20200724-NRCS-LSC-0038-Rice_Harvesting.webm/960px-20200724-NRCS-LSC-0038-Rice_Harvesting.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/4/48/20200724-NRCS-LSC-0038-Rice_Harvesting.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0038-Rice_Harvesting.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0709-Rice Harvesting.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/20200724-NRCS-LSC-0709-Rice_Harvesting.webm/960px-20200724-NRCS-LSC-0709-Rice_Harvesting.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/1/14/20200724-NRCS-LSC-0709-Rice_Harvesting.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0709-Rice_Harvesting.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0536-Rice Harvesting.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/20200724-NRCS-LSC-0536-Rice_Harvesting.webm/960px-20200724-NRCS-LSC-0536-Rice_Harvesting.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/b/b2/20200724-NRCS-LSC-0536-Rice_Harvesting.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0536-Rice_Harvesting.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0042-Rice Harvesting.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/20200724-NRCS-LSC-0042-Rice_Harvesting.webm/960px-20200724-NRCS-LSC-0042-Rice_Harvesting.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/b/bd/20200724-NRCS-LSC-0042-Rice_Harvesting.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0042-Rice_Harvesting.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0041-Rice Harvesting.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/20200724-NRCS-LSC-0041-Rice_Harvesting.webm/960px-20200724-NRCS-LSC-0041-Rice_Harvesting.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/5/57/20200724-NRCS-LSC-0041-Rice_Harvesting.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0041-Rice_Harvesting.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0032-Rice Harvesting.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/20200724-NRCS-LSC-0032-Rice_Harvesting.webm/960px-20200724-NRCS-LSC-0032-Rice_Harvesting.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/2/25/20200724-NRCS-LSC-0032-Rice_Harvesting.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0032-Rice_Harvesting.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:20200724-NRCS-LSC-0022-Rice Harvesting.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/20200724-NRCS-LSC-0022-Rice_Harvesting.webm/960px-20200724-NRCS-LSC-0022-Rice_Harvesting.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/b/be/20200724-NRCS-LSC-0022-Rice_Harvesting.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0022-Rice_Harvesting.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "USDAgov",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:Rice Harvest in Japan.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Rice_Harvest_in_Japan.webm/960px-Rice_Harvest_in_Japan.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/1/12/Rice_Harvest_in_Japan.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Rice_Harvest_in_Japan.webm",
-   "w": 1440,
-   "h": 1080,
-   "autor": "from the film «Lumière, l’aventure continue» (Thierry Frémau",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:Threshing rice by hand 1920x1080.ogv",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Threshing_rice_by_hand_1920x1080.ogv/960px-Threshing_rice_by_hand_1920x1080.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Threshing_rice_by_hand_1920x1080.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Threshing_rice_by_hand_1920x1080.ogv",
-   "w": 1920,
-   "h": 1080,
-   "autor": "Brian Dell",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:Threshing rice by hand 320x180.ogv",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Threshing_rice_by_hand_320x180.ogv/250px-Threshing_rice_by_hand_320x180.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/3/30/Threshing_rice_by_hand_320x180.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Threshing_rice_by_hand_320x180.ogv",
-   "w": 320,
-   "h": 180,
-   "autor": "Brian Dell",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:Rice-Terrace.theora.ogv",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Rice-Terrace.theora.ogv/960px-Rice-Terrace.theora.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/5/55/Rice-Terrace.theora.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Rice-Terrace.theora.ogv",
-   "w": 2560,
-   "h": 1080,
-   "autor": "Juneglp",
-   "lic": "CC BY-SA 3.0"
-  },
-  {
-   "titulo": "File:Sowing rice in Italy.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sowing_rice_in_Italy.webm/960px-Sowing_rice_in_Italy.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Sowing_rice_in_Italy.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Sowing_rice_in_Italy.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "Nicola Quirico",
-   "lic": "CC BY-SA 4.0"
-  },
-  {
-   "titulo": "File:Auguste & Louis Lumière- Moulin à homme pour l’arrosage des rizières (1898).webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Auguste_%26_Louis_Lumi%C3%A8re-_Moulin_%C3%A0_homme_pour_l%E2%80%99arrosage_des_rizi%C3%A8res_%281898%29.webm/500px-Auguste_%26_Louis_Lumi%C3%A8re-_Moulin_%C3%A0_homme_pour_l%E2%80%99arrosage_des_rizi%C3%A8res_%281898%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/2/24/Auguste_%26_Louis_Lumi%C3%A8re-_Moulin_%C3%A0_homme_pour_l%E2%80%99arrosage_des_rizi%C3%A8res_%281898%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Auguste_%26_Louis_Lumi%C3%A8re-_Moulin_%C3%A0_homme_pour_l%E2%80%99arrosage_des_rizi%C3%A8res_(1898).webm",
-   "w": 640,
-   "h": 480,
-   "autor": "iconauta",
-   "lic": "Public domain"
-  },
-  {
-   "titulo": "File:Paddy Fields.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Paddy_Fields.webm/960px-Paddy_Fields.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Paddy_Fields.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Paddy_Fields.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "Bhuvi Uniyal",
-   "lic": "CC BY-SA 4.0"
-  },
-  {
-   "titulo": "File:52. Сложени скробни зрна од ориз (Oryza sativa).ogg",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/52._%D0%A1%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8_%D1%81%D0%BA%D1%80%D0%BE%D0%B1%D0%BD%D0%B8_%D0%B7%D1%80%D0%BD%D0%B0_%D0%BE%D0%B4_%D0%BE%D1%80%D0%B8%D0%B7_%28Oryza_sativa%29.ogg/960px-52._%D0%A1%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8_%D1%81%D0%BA%D1%80%D0%BE%D0%B1%D0%BD%D0%B8_%D0%B7%D1%80%D0%BD%D0%B0_%D0%BE%D0%B4_%D0%BE%D1%80%D0%B8%D0%B7_%28Oryza_sativa%29.ogg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/c/c1/52._%D0%A1%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8_%D1%81%D0%BA%D1%80%D0%BE%D0%B1%D0%BD%D0%B8_%D0%B7%D1%80%D0%BD%D0%B0_%D0%BE%D0%B4_%D0%BE%D1%80%D0%B8%D0%B7_%28Oryza_sativa%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:52._%D0%A1%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8_%D1%81%D0%BA%D1%80%D0%BE%D0%B1%D0%BD%D0%B8_%D0%B7%D1%80%D0%BD%D0%B0_%D0%BE%D0%B4_%D0%BE%D1%80%D0%B8%D0%B7_(Oryza_sativa).ogg",
-   "w": 1920,
-   "h": 1080,
-   "autor": "Deni Ingilizovski",
-   "lic": "CC BY-SA 4.0"
-  },
-  {
-   "titulo": "File:Rice transplanter in use - rural Kanagawa - 2023 June 13.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Rice_transplanter_in_use_-_rural_Kanagawa_-_2023_June_13.webm/960px-Rice_transplanter_in_use_-_rural_Kanagawa_-_2023_June_13.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/2/29/Rice_transplanter_in_use_-_rural_Kanagawa_-_2023_June_13.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Rice_transplanter_in_use_-_rural_Kanagawa_-_2023_June_13.webm",
-   "w": 3840,
-   "h": 2160,
-   "autor": "Nesnad",
-   "lic": "CC BY-SA 4.0"
-  },
-  {
-   "titulo": "File:Mardege eme di sawah Mandailing Natal.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mardege_eme_di_sawah_Mandailing_Natal.webm/960px-Mardege_eme_di_sawah_Mandailing_Natal.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mardege_eme_di_sawah_Mandailing_Natal.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Mardege_eme_di_sawah_Mandailing_Natal.webm",
-   "w": 1920,
-   "h": 1080,
-   "autor": "IHLubis",
-   "lic": "CC BY-SA 4.0"
-  },
-  {
-   "titulo": "File:Human-powered waterwheel for rice paddies.webm",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Human-powered_waterwheel_for_rice_paddies.webm/960px-Human-powered_waterwheel_for_rice_paddies.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-   "full": "https://upload.wikimedia.org/wikipedia/commons/1/11/Human-powered_waterwheel_for_rice_paddies.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/wiki/File:Human-powered_waterwheel_for_rice_paddies.webm",
-   "w": 1440,
-   "h": 1080,
-   "autor": "Gabriel Veyre",
-   "lic": "Public domain"
-  }
- ]
+ "videos": []
 }
