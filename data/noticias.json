@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T19:29:46.569Z",
+ "actualizado": "2027-01-02T00:54:22.110Z",
  "zona_horaria": "America/Bogota",
  "total": 150,
  "items": [
@@ -29,6 +29,13 @@
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQXl2VGJ0RE9hUkJubDFNSTZwRVVybi1SOUhSam8xRTdYeWpGRGgyN2gwSzBtalFxZWhvV2Zsbm94MndtQUtpdWlweGRMU0ptZmMyTEtxdW96Q0ZCRmZ0OURqaW03cUNrdzdUR3A5UENpYU9ZbVo2SEtmRlVyVnFDSkR2SXBvUlFCT0pKT2tnVlhpOHJuSUxWMUZSYTNOOFM3V2ZpSjFNQXczbVFvRE9lcVJ5eUduVnM5U2VwSjFlR1ZPYkN3ZkJhSy1zZXZ1TzI0OE5QMXk2akVpTEh6RXfSAfgBQVVfeXFMT2M3MjJCa0FuYk0ySHdTZ2lOVWhlVEVnMWlGb0FXcm13Z1ZLWmdLZk93ZFBzRjJxekJUSjlDTkxLT3BfUGFvNmt0NGxJZjd4b0V6aHdoa28xMjNDRGlFTlpTLTZIRmlOLU5ZOFNNTEE5RGtVMkYyM2NScUZPck9BQjlOV1NKZFhSX1dGTllKQk5WMXlfbGVBcXRuT0V3UnZrTkl6NkNHcVU1RlBZSlZzMEZHTXN3MERycUFxUkRTVHRVbEVNM2Z4dURfYllJZ2VaU1Z2b0JzYVU5REdfdmx0YWpkWU5PTW5ONG5qaDVVLUtITENJUy13d2Y?oc=5",
    "fuente": "Infobae",
    "fecha": "2026-12-31T14:37:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "El Niño golpea al 30% de los cultivos de arroz en Ecuador y acerca el precio al 'límite del mercado'",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVGJDSzAzd1JTeVp6UTV1SThjcnA1Rk1hS2xIVnRfS3d4SkROTFpaQWVKRmRfUXQ3VHhpclVKeXBzdXRVSHllUF9odm8wczVQSlIxTjlSQnFWWWVuXzRVTDhNZGd2XzdTS1NPQVhfLVBiNmVidF9DcTFka3NpZzlURXdHY016UnFTLXBMdC12dndqamRZTVhQcHk4bjdkSFlNM2Z0ZFJCZENBZVY2S2lWYmpOY19iYjJPOGVSeGF3aG54T2hxZnpZQmMyVXlZQzNBbnBV?oc=5",
+   "fuente": "Primicias",
+   "fecha": "2026-12-31T10:55:00.000Z",
    "imagen": ""
   },
   {
@@ -116,16 +123,16 @@
    "imagen": ""
   },
   {
-   "titulo": "¿Son suficientes las medidas del Gobierno para amortiguar el impacto del acuerdo comercial con Estados Unidos para arroceros y ganaderos?",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQVTEwd2lMdjk0YTNpQnJLR01hQlViRmR3Z0kzMWVOSnNKTHlMYW1hWTRnbE05N3dWWWNQb1RXdXY5UG1BMEQxUUt1NHNUV0NXVlZ0NEEyWkJvWmJzQl9nSnNkRl8tWlpoMHZRRmNJdF9lUjJHQ1U4WVdnbFBWTk5HTVF0eUpDODRicUJEZVgxdjBtZGZnRnFzU2lmWnNTZzhFWlBQeUQ2dng3Y2xUNkJjN1VtMnBWLVA1QV9KTkg4MW9XVEJlaXJFM2s4cGN6dVR6SGFGZ0RqSTFHNjBscjlFbjA3S3RDcGNqUFUwUi1yV1BUeGpZc0N5X25qVTJ0azYtWnpvVHlLTFNWVTE5dDN1RUI5SWzSAZoCQVVfeXFMTWs3aGJnWGlCQmswNUFfZWJ1amNHQ2NFbEZzek1kTUw5bjZKU25OVFFZaWh0SDFvZ2pxakVRZnRPVDAzR1ZaY2RyaHFPbl9KS1AzSExsMXlFMFl1SUZuelN1RTRpTUpIckR0cFNLTEZQWWZ5Y01iWkVUWS1qLTNlM1o3ZHd3eFdnY1lCbmhtcndvMjdONk15b2wwb3JEWnUxYUlxRzd0TjhGVFcyS1VEWUZFSWUtTHFna2l5WDJiVWEwMFVmV2tvSlVlbnd6VXNTWEtEejZRMkdLMlRKTUdRM200RzQ0ckI2NmlfRzJvbl9XMnFkMGVibEMycFh0WTlKVDhoUndzdU16VXQwdVhOcUpsc3JpdHpiQW5n?oc=5",
-   "fuente": "El Tiempo",
+   "titulo": "Impacto acuerdo comercial Estados Unidos ganaderos arroceros",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVDBTUVMzbUFNUGJQOEZhRnZmeVFnVXUxczFTVjNPZjdiNnBpVE5fNnF3dHN4cG5lVlBzWHV6SEN1b3ZVQXd4dHlWTkxIeVB2c3JXTlBUb3FGcHlOWWFzTld4cGJuelI0WS1jY01ITTNMb2tRODZGTzV4dmJBQVZmUTktYTc?oc=5",
+   "fuente": "Estrella Digital Colombia",
    "fecha": "2026-12-29T20:58:11.000Z",
    "imagen": ""
   },
   {
-   "titulo": "Impacto acuerdo comercial Estados Unidos ganaderos arroceros",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVDBTUVMzbUFNUGJQOEZhRnZmeVFnVXUxczFTVjNPZjdiNnBpVE5fNnF3dHN4cG5lVlBzWHV6SEN1b3ZVQXd4dHlWTkxIeVB2c3JXTlBUb3FGcHlOWWFzTld4cGJuelI0WS1jY01ITTNMb2tRODZGTzV4dmJBQVZmUTktYTc?oc=5",
-   "fuente": "Estrella Digital Colombia",
+   "titulo": "¿Son suficientes las medidas del Gobierno para amortiguar el impacto del acuerdo comercial con Estados Unidos para arroceros y ganaderos?",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQVTEwd2lMdjk0YTNpQnJLR01hQlViRmR3Z0kzMWVOSnNKTHlMYW1hWTRnbE05N3dWWWNQb1RXdXY5UG1BMEQxUUt1NHNUV0NXVlZ0NEEyWkJvWmJzQl9nSnNkRl8tWlpoMHZRRmNJdF9lUjJHQ1U4WVdnbFBWTk5HTVF0eUpDODRicUJEZVgxdjBtZGZnRnFzU2lmWnNTZzhFWlBQeUQ2dng3Y2xUNkJjN1VtMnBWLVA1QV9KTkg4MW9XVEJlaXJFM2s4cGN6dVR6SGFGZ0RqSTFHNjBscjlFbjA3S3RDcGNqUFUwUi1yV1BUeGpZc0N5X25qVTJ0azYtWnpvVHlLTFNWVTE5dDN1RUI5SWzSAZoCQVVfeXFMTWs3aGJnWGlCQmswNUFfZWJ1amNHQ2NFbEZzek1kTUw5bjZKU25OVFFZaWh0SDFvZ2pxakVRZnRPVDAzR1ZaY2RyaHFPbl9KS1AzSExsMXlFMFl1SUZuelN1RTRpTUpIckR0cFNLTEZQWWZ5Y01iWkVUWS1qLTNlM1o3ZHd3eFdnY1lCbmhtcndvMjdONk15b2wwb3JEWnUxYUlxRzd0TjhGVFcyS1VEWUZFSWUtTHFna2l5WDJiVWEwMFVmV2tvSlVlbnd6VXNTWEtEejZRMkdLMlRKTUdRM200RzQ0ckI2NmlfRzJvbl9XMnFkMGVibEMycFh0WTlKVDhoUndzdU16VXQwdVhOcUpsc3JpdHpiQW5n?oc=5",
+   "fuente": "El Tiempo",
    "fecha": "2026-12-29T20:58:11.000Z",
    "imagen": ""
   },
@@ -424,13 +431,6 @@
    "imagen": ""
   },
   {
-   "titulo": "Gobierno anuncia piloto para sembrar 20.000 hectáreas de arroz en La Mojana y condonará deudas",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3dzUXAtcllQN3BJeUxkQ2prVU9uOTMwTWtXS3hnUVp3TW04RXRlTHN2bEtNZmk3aFhHa2lSY0xzZGVYOExpNU5Oa3k4bHZJa3ZqWExlLTVEckVCSk1FSjBqV0NvOFBYdFNOTVVrX2Utb3lmNlI5ellvZU9lSU1qVzVMUUFmWTk1cExMNUpHeDRPZGFLMWRqcnlZVlQyZTJEdV9xcG81b3l4Y1haMm5nWXhKbDFYR0ZocUJkd0twRzBlQ2NL0gHKAUFVX3lxTFBtNXowX3BNRkt1NTdBMnNRTjBRejJ3UGZvdldZS1N4UlJNZ29TaVpmb3h0YUFWRGtBZWMyZl85dFRJbTZsMmVwWFZkeFlwcC10RjBsMmc2eS1TbDdTNWNzYVZiRWhJUFFnZV9QcHdfVkV0Y2pLUU1GU0NEb0pHUEx3SGJtVkZUdDQ2V1ZnYlRCXzNzdFJ2RmRiOUVHSUVBTDI4VHpieTdFVVlqWDBnSF8wUTNLZHZjM0Z0aURoQ2V3ZnJUXzRfdWV3cVE?oc=5",
-   "fuente": "Valora Analitik",
-   "fecha": "2026-12-22T15:30:00.000Z",
-   "imagen": ""
-  },
-  {
    "titulo": "Colombia apuesta por 20.000 hectáreas de arroz para transformar la economía rural",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVm9jWTc1ak44QUgxT09XY2FnSmdHWUdHdFVqLXBpVnZuaGRQY0dUMHZGdDFQYzJ6U3p6U2xLSGZyZWt0ZS1YQzdHdDk1cEltV01ESkx2aFRNdUVHa0ZiV3VCTU5hMi1VclVWNHNIUkU4OVB3UTJPY2htSVd2cHlZLWZLanFEbTk4VklYXzFneUxzN0JwT21ySTZjSUthUU8wakRYb01oUGVFam5sTHk0OFd1T0xTYzFqRlc3MzFGdlROVjBXbGdXaGlRZmo?oc=5",
    "fuente": "AgroLatam",
@@ -490,6 +490,13 @@
    "titulo": "“Somos productores, no anfibios”: arroceros de La Mojana respaldan nuevo plan integral para Caregato",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORlZleF9JU2NCeDQ5bWJhTDluZ1lEcEtVazRPTi1ORkFvdG5RdDVFNFFGSFFHaVN2dzJNeWRSWWs3R1Z5VjF2YUZGcXplTjRDZUJHdEplMFMycjl2bDdTbTlubjlBakd5UDdCalZFQkwtUmwyTEhHcVNfdGhnVkZLQkQ4cFQ0Qk9iV2lxdmU5RkNianA1Ni1FeG9XWlBQNFRKNTZKckNDNWFWbTl6dENJeDdPaDdRS2Rua3BHbi0za01TTGRQS3pFeUR4NNIB3wFBVV95cUxQaGQ1SVoyMGVDSERtWUo5UWZzSFM4ckxHQ2tZQVE2OWNfeUlTSVNtejBLWHpETXMtWURXM21KT1JGbkkyZTRRMTJvekhyMlY4bXliNVpxbks2WERDalVHcDNua0QzX3dJYmdoMktESW0xV2xTcG40S09kbmY5dXpRVWJPcFNGd0dYbWRaVGFYdzFuT0ZKajBaRHpvNFFkYnB1N2JDWVBNT1EwcUNSb1Y1anl3eDh4SjdzUHF3UUwyQ2Vzc1RhNVp2N0lNY29lbU5ZempJdXpGSlNVNzh1b01J?oc=5",
    "fuente": "Caracol Radio",
+   "fecha": "2026-12-22T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Gobierno anuncia piloto para sembrar 20.000 hectáreas de arroz en La Mojana y condonará deudas",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3dzUXAtcllQN3BJeUxkQ2prVU9uOTMwTWtXS3hnUVp3TW04RXRlTHN2bEtNZmk3aFhHa2lSY0xzZGVYOExpNU5Oa3k4bHZJa3ZqWExlLTVEckVCSk1FSjBqV0NvOFBYdFNOTVVrX2Utb3lmNlI5ellvZU9lSU1qVzVMUUFmWTk1cExMNUpHeDRPZGFLMWRqcnlZVlQyZTJEdV9xcG81b3l4Y1haMm5nWXhKbDFYR0ZocUJkd0twRzBlQ2NL0gHKAUFVX3lxTFBtNXowX3BNRkt1NTdBMnNRTjBRejJ3UGZvdldZS1N4UlJNZ29TaVpmb3h0YUFWRGtBZWMyZl85dFRJbTZsMmVwWFZkeFlwcC10RjBsMmc2eS1TbDdTNWNzYVZiRWhJUFFnZV9QcHdfVkV0Y2pLUU1GU0NEb0pHUEx3SGJtVkZUdDQ2V1ZnYlRCXzNzdFJ2RmRiOUVHSUVBTDI4VHpieTdFVVlqWDBnSF8wUTNLZHZjM0Z0aURoQ2V3ZnJUXzRfdWV3cVE?oc=5",
+   "fuente": "Valora Analitik",
    "fecha": "2026-12-22T08:00:00.000Z",
    "imagen": ""
   },
@@ -1044,13 +1051,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVIzSUlQYWphWnlDeFB2am5GY2hvUkM5dEU4Sm1DQ2NkT0dHWHNoRGpybmNwSWRMUjh0M3pEWjF3aFNBMnRqWmxGV25BZUIwSDI0cXNFbUpFelprR3hIa2NZb0xxTldPeFJLcG44X2hVNGJxMnR4WHFRbU5iQk9KM1BXeDhfa0gx?oc=5",
    "fuente": "HSB Noticias",
    "fecha": "2026-11-30T13:16:25.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "USA Rice Federation: Chile en el horizonte de los arroceros estadounidenses",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTWk0c2hqVW5Ed2IzYkRfLWdHWnZJNW9DVHY0aWxYOGJ1SHpXaHR3TEhVMmtDN19ualp5R0o5Tk01M0c0X2FaaFZac21HcVFwRUVZbFh4NnlVT3ZuaVY3Ni1CcXpyckxXS1hZa3VWdnNqaHBYOXQ0RGVKdUdVbW5ia3RiaVFGZzRabkRmSFJJTFVVeTByYXYyWUU4cEVNcFFmSWNxVEp2dEpkLVNadi1nUQ?oc=5",
-   "fuente": "Chef & Hotel",
-   "fecha": "2026-11-30T12:01:44.000Z",
    "imagen": ""
   }
  ]
